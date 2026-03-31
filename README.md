@@ -1,0 +1,1 @@
+Block-Diagram and LTSpice-simulations do not match final PCB-design at this moment 
